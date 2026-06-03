@@ -1,0 +1,13 @@
+opencv-python
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+seabornopencv-python
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+seaborn
